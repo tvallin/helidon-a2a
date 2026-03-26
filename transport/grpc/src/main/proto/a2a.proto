@@ -1,0 +1,195 @@
+syntax = "proto3";
+
+package io.a2a.grpc;
+
+option java_multiple_files = true;
+option java_package = "io.helidon.extensions.a2a.grpc";
+option java_outer_classname = "A2A";
+
+import "google/protobuf/empty.proto";
+import "google/protobuf/struct.proto";
+import "google/protobuf/timestamp.proto";
+
+service A2AService {
+  rpc SendMessage(SendMessageRequest) returns (SendMessageResponse);
+  rpc SendStreamingMessage(SendMessageRequest) returns (stream StreamResponse);
+  rpc GetTask(GetTaskRequest) returns (Task);
+  rpc CancelTask(CancelTaskRequest) returns (Task);
+  rpc TaskSubscription(TaskSubscriptionRequest) returns (stream StreamResponse);
+  rpc CreateTaskPushNotificationConfig(CreateTaskPushNotificationConfigRequest) returns (TaskPushNotificationConfig);
+  rpc GetTaskPushNotificationConfig(GetTaskPushNotificationConfigRequest) returns (TaskPushNotificationConfig);
+  rpc ListTaskPushNotificationConfig(ListTaskPushNotificationConfigRequest) returns (ListTaskPushNotificationConfigResponse);
+  rpc GetAgentCard(GetAgentCardRequest) returns (AgentCard);
+  rpc DeleteTaskPushNotificationConfig(DeleteTaskPushNotificationConfigRequest) returns (google.protobuf.Empty);
+}
+
+message GetAgentCardRequest {}
+
+message GetTaskRequest {
+  string name = 1;
+}
+
+message CancelTaskRequest {
+  string name = 1;
+}
+
+message TaskSubscriptionRequest {
+  string name = 1;
+}
+
+message CreateTaskPushNotificationConfigRequest {
+  string parent = 1;
+  string config_id = 2;
+  TaskPushNotificationConfig config = 3;
+}
+
+message GetTaskPushNotificationConfigRequest {
+  string parent = 1;
+  string config_id = 2;
+}
+
+message ListTaskPushNotificationConfigRequest {
+  string parent = 1;
+}
+
+message DeleteTaskPushNotificationConfigRequest {
+  string parent = 1;
+  string config_id = 2;
+}
+
+message ListTaskPushNotificationConfigResponse {
+  repeated TaskPushNotificationConfig configs = 1;
+}
+
+message TaskPushNotificationConfig {}
+
+message SendMessageConfiguration {}
+
+message SendMessageRequest {
+  Message request = 1;
+  SendMessageConfiguration configuration = 2;
+  google.protobuf.Struct metadata = 3;
+}
+
+message SendMessageResponse {
+  oneof payload {
+    Task task = 1;
+    Message msg = 2;
+  }
+}
+
+message StreamResponse {
+  oneof payload {
+    Task task = 1;
+    Message msg = 2;
+    TaskStatusUpdateEvent status_update = 3;
+    TaskArtifactUpdateEvent artifact_update = 4;
+  }
+}
+
+message AgentCard {
+  string protocol_version = 1;
+  string name = 2;
+  string description = 3;
+  string url = 4;
+  string preferred_transport = 5;
+  repeated AgentInterface additional_interfaces = 6;
+  string version = 7;
+  AgentCapabilities capabilities = 8;
+  repeated string default_input_modes = 9;
+  repeated string default_output_modes = 10;
+  repeated AgentSkill skills = 11;
+}
+
+message AgentCapabilities {
+  bool streaming = 1;
+  bool push_notifications = 2;
+}
+
+message AgentSkill {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+message AgentInterface {
+  string url = 1;
+  string transport = 2;
+}
+
+message Message {
+  string message_id = 1;
+  Role role = 2;
+  repeated Part content = 3;
+  string task_id = 4;
+  string context_id = 5;
+}
+
+enum Role {
+  ROLE_UNSPECIFIED = 0;
+  ROLE_USER = 1;
+  ROLE_AGENT = 2;
+}
+
+message Part {
+  oneof part {
+    string text = 1;
+    FilePart file = 2;
+    DataPart data = 3;
+  }
+}
+
+message FilePart {
+  string uri = 1;
+}
+
+message DataPart {
+  bytes data = 1;
+}
+
+message Artifact {
+  string artifact_id = 1;
+  string name = 2;
+  string description = 3;
+  repeated Part parts = 4;
+}
+
+message Task {
+  string id = 1;
+  string context_id = 2;
+  TaskStatus status = 3;
+  repeated Artifact artifacts = 4;
+  repeated Message history = 5;
+}
+
+message TaskStatus {
+  TaskState state = 1;
+  google.protobuf.Timestamp timestamp = 2;
+  Message update = 3;
+}
+
+enum TaskState {
+  TASK_STATE_UNSPECIFIED = 0;
+  TASK_STATE_SUBMITTED = 1;
+  TASK_STATE_WORKING = 2;
+  TASK_STATE_INPUT_REQUIRED = 3;
+  TASK_STATE_AUTH_REQUIRED = 4;
+  TASK_STATE_COMPLETED = 5;
+  TASK_STATE_CANCELLED = 6;
+  TASK_STATE_FAILED = 7;
+  TASK_STATE_REJECTED = 8;
+}
+
+message TaskStatusUpdateEvent {
+  string task_id = 1;
+  TaskStatus status = 2;
+  bool final = 3;
+  string context_id = 4;
+}
+
+message TaskArtifactUpdateEvent {
+  string task_id = 1;
+  Artifact artifact = 2;
+  bool append = 3;
+  bool last_chunk = 4;
+}

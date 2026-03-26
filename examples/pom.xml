@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>io.helidon.extensions.a2a</groupId>
+        <artifactId>helidon4-extensions-a2a-project</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>helidon4-extensions-a2a-examples</artifactId>
+    <packaging>pom</packaging>
+    <name>Helidon A2A Examples</name>
+
+    <modules>
+        <module>basic-agent</module>
+        <module>httpjson-agent</module>
+        <module>grpc-agent</module>
+        <module>complex-agent</module>
+        <module>demo</module>
+    </modules>
+</project>

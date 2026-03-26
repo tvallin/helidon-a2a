@@ -1,0 +1,2 @@
+io.helidon.extensions.a2a.bootstrap.TestHttpJsonTransportProvider
+io.helidon.extensions.a2a.bootstrap.TestJsonRpcTransportProvider

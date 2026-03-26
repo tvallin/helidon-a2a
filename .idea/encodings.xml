@@ -1,23 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/bootstrap/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/bootstrap/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/core/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/examples/basic-agent/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/examples/basic-agent/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/complex-agent/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/complex-agent/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/demo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/demo/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/demo/travel-inventory/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/demo/travel-inventory/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/demo/travel-manager/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/demo/travel-manager/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/demo/travel-planner/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/demo/travel-planner/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/grpc-agent/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/grpc-agent/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/httpjson-agent/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/httpjson-agent/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/examples/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/grpc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/grpc/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/helidon-a2a-core/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/helidon-a2a-core/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/helidon-a2a-examples/basic-agent/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/helidon-a2a-examples/basic-agent/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-examples/complex-agent/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-examples/complex-agent/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-examples/grpc-agent/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-examples/grpc-agent/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-examples/httpjson-agent/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-examples/httpjson-agent/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/helidon-a2a-examples/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/helidon-a2a-examples/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-grpc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-grpc/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-httpjson/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-httpjson/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-jsonrpc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-jsonrpc/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/helidon-a2a-model/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/helidon-a2a-model/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-tck/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/helidon-a2a-tck/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/helidon-a2a-testing/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/helidon-a2a-testing/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/helidon-a2a-webserver/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/helidon-a2a-webserver/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/httpjson/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/httpjson/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/jsonrpc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/jsonrpc/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/model/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/model/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/tck/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/tck/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/testing/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/testing/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/transport-spike/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/transport-spike/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/transport/grpc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/transport/grpc/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/transport/httpjson/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/transport/httpjson/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/transport/jsonrpc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/transport/jsonrpc/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/transport/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/transport/src/main/resources" charset="UTF-8" />
   </component>
 </project>

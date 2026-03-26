@@ -1,0 +1,9 @@
+
+langchain4j:
+  providers:
+    ollama:
+      base-url: "http://localhost:11434"
+  models:
+    ollama-chat-model:
+      provider: ollama
+      model-name: "llama3.1"
